@@ -8,13 +8,13 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2026
-    month: 1
-    day: 5
+    month: 7
+    day: 14
   }
   identifier {
     type: "Git"
     value: "https://github.com/onetrueawk/awk.git"
-    version: "61a7c75e225e3035390be32d635545e40d8c5faf"
-    closest_version: "20251225"
+    version: "5739fd79bcfc75ba7526773d0cf634521f8aca3c"
+    closest_version: "20260426"
   }
 }
