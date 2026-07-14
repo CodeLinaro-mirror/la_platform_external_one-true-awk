@@ -117,6 +117,13 @@ cc_binary {
     vendor: true,
 }
 
+cc_binary {
+    name: "awk_ota_recovery",
+    defaults: ["awk-defaults"],
+    stem: "awk",
+    ota_recovery_ramdisk: true,
+}
+
 cc_binary_host {
     name: "one-true-awk",
     defaults: ["awk-defaults"],
